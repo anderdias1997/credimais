@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credimais</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1> Aqui você tem crédito facilitado para o seu negócio!</h1>
+<p> Preencha o cadastro abaixo e veja as ofertas disponiveis para sua empresa agora:</p>
+
+<h1>Formulário de proposta</h1>
+  
+  <form action="oferta.html" method="post">
+    <label for="nome">Seu nome:</label><br>
+    <input type="text" id="nome" name="nome" required><br><br>
+    
+    <label for="email">Seu E-mail:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <label for="cargo">Qual cargo hierárquico você ocupa dentro da empresa?</label><br>
+    <select id="cargo" name="cargo" required>
+      <option value="">Selecione um cargo</option>
+      <option value="ceo">Diretor / CEO</option>
+      <option value="gerente">Gerente</option>
+      <option value="coordenador">Coordenador</option>
+      <option value="supervisor">Supervisor</option>
+      <option value="analista">Analista</option>
+      <option value="assistente">Assistente</option>
+      <option value="estagiario">Estagiário</option>
+      <option value="outro">Outro</option>
+    </select><br><br>
+
+    <label for="empresa">Nome da sua empresa:</label><br>
+    <input type="text" id="empresa" name="empresa" required><br><br>
+    
+    <label for="segmento">Qual o segmento que sua empresa atua?</label><br>
+    <select id="segmento" name="segmento" required>
+      <option value="">Selecione um segmento</option>
+      <option value="comercio">Comércio</option>
+      <option value="servicos">Serviços</option>
+      <option value="industria">Indústria</option>
+      <option value="tecnologia">Tecnologia</option>
+      <option value="agro">Agro</option>
+      <option value="saude">Saúde</option>
+      <option value="educacao">Educação</option>
+      <option value="outros">Outros</option>
+    </select><br><br>
+
+    <label for="cnpj">CNPJ:</label><br>
+    <input type="number" id="cnpj" name="cnpj" required><br><br>
+    
+    
+    <button type="submit">Enviar</button>
+    <button type="reset">Limpar</button>
+  </form>
+
+</body>
+</html>
